@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Ember & Dough Pizzeria",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39948562c7197057/view?project=689f4acb0019f2d2bc66",
+    "description": "Neapolitan-style pies with long-fermented dough, wood-fired blistered crusts, and seasonal toppings.",
+    "menuItems": [
+      {
+        "name": "Margherita",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfaUrO87ti4tRlp1fLqYijdZixKKG7JOQUAQ&s"
+      },
+      {
+        "name": "Pepperoni",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQugXpVRngY9P616NZ57jyx2kl-Xoq_DbC58A&s"
+      },
+      {
+        "name": "Funghi",
+        "photoId": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa3a1b8932660eefea/view?project=689f4acb0019f2d2bc66"
+      },
+      {
+        "name": "Four Cheese",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkCNRZAkiTx0PBhk7vTMJULYQjS94bqw8Lvw&s"
+      },
+      {
+        "name": "Veggie Supreme",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvKrvYyLC_eyksYv5xOegtAIjYj6NjHBm-Qg&s"
+      }
+    ]
+  },
+  {
+    "name": "Sora Sushi Bar",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39a1c2cb7ceb5bbc/view?project=689f4acb0019f2d2bc66",
+    "description": "Classic nigiri and creative rolls, fish flown in daily and rice seasoned the Tokyo way.",
+    "menuItems": [
+      {
+        "name": "Assorted Nigiri",
+        "photoId": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa3a438b4508ac384c/view?project=689f4acb0019f2d2bc66"
+      },
+      {
+        "name": "Sushi Platter",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpEGa52lElsycyoV-ziL8-L9dK4kdZ_JyOwQ&s"
+      },
+      {
+        "name": "Sashimi Deluxe",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI1PZ7ZxonbRI--OuGlUp2OG9cdzy6hSYDFQ&s"
+      },
+      {
+        "name": "Ramen Shoyu",
+        "photoId": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa3a7cec3db73fc0fd/view?project=689f4acb0019f2d2bc66"
+      },
+      {
+        "name": "Okonomiyaki",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREQH1WN8k8jejNQka5wXZUlTtjaGj3X7N5A&s"
+      }
+    ]
+  },
+  {
+    "name": "Stack & Smash Burgers",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39ad46935565f9ae/view?project=689f4acb0019f2d2bc66",
+    "description": "Smash burgers with crisp edges, melty cheese, house pickles and soft potato buns.",
+    "menuItems": [
+      {
+        "name": "Cheeseburger",
+        "photoId": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa3a8bc4bb71a2435d/view?project=689f4acb0019f2d2bc66"
+      },
+      {
+        "name": "Double Smash",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiGh7FQlRgqiY7YMxMQFp58bHCOlj2w2wdBQ&s"
+      },
+      {
+        "name": "BBQ Bacon Burger",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe4NehledkoNTv8XzV4RAMg67rGNpQSLOanw&s"
+      },
+      {
+        "name": "Mushroom Swiss",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFnPwnmWfGuVXblPZHvkl_CFBU46SdPyrz-g&s"
+      },
+      {
+        "name": "Spicy Jalapeño",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeFldFmxBVlW3avVMCceeqGAr18Kb_98FFrg&s"
+      }
+    ]
+  },
+  {
+    "name": "Masala Junction",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39ba2576596f6b78/view?project=689f4acb0019f2d2bc66",
+    "description": "North & South Indian comfort: rich curries, biryanis, and dosas with house-ground masalas.",
+    "menuItems": [
+      {
+        "name": "Butter Chicken",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYu23vQeMPj8nHSCvQwA4xd3t9e_WOgJ-6ZQ&s"
+      },
+      {
+        "name": "Chicken Biryani",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj5dQV_gOusiFE8lpS-qp8nV_Gr-lFIqGo4w&s"
+      },
+      {
+        "name": "Palak Paneer",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw9f952c9JGJIFOQt5UvOwBeg3MXGAkgwPxA&s"
+      },
+      {
+        "name": "Masala Dosa",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJBLsFpUMxdTOzlhGcmCs89pfzrgCaMMG33Q&s"
+      },
+      {
+        "name": "Paneer Tikka",
+        "photoId": "https://www.cookwithmanali.com/wp-content/uploads/2015/07/Restaurant-Style-Recipe-Paneer-Tikka.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bangkok Street Kitchen",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39daeb0b113c7ac5/view?project=689f4acb0019f2d2bc66",
+    "description": "Wok-kissed Thai staples: balanced sweet, sour, salty, spicy — cooked to order.",
+    "menuItems": [
+      {
+        "name": "Pad Thai",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCylxfP50ETWvYyVwTx3qbbPj27wYtyyW5GQ&s"
+      },
+      {
+        "name": "Green Curry Chicken",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHds5Udo06toWjsRQiEybmlW6ztGIE3skfXA&s"
+      },
+      {
+        "name": "Tom Yum Soup",
+        "photoId": "https://hot-thai-kitchen.com/wp-content/uploads/2013/03/tom-yum-goong-blog-500x500.jpg"
+      },
+      {
+        "name": "Pad See Ew",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHq7n5MrJ_-nhFOd8btclfxPsyNIhNC1Lvbg&s"
+      },
+      {
+        "name": "Som Tam (Papaya Salad)",
+        "photoId": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQycCG7U7-hEaNQV1Wb1utqNHKa-qJs5RJTJA&s"
+      }
+    ]
+  },
+  {
+    "name": "Casa Verde Taqueria",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39e716b788aea2d7/view?project=689f4acb0019f2d2bc66",
+    "description": "Mexico City–style tacos on fresh corn tortillas, charcoal-grilled fillings and bright salsas.",
+    "menuItems": []
+  },
+  {
+    "name": "Morning Bean Café",
+    "imageUrl": "https://fra.cloud.appwrite.io/v1/storage/buckets/68a20c42001aef95854e/files/68aa39f69197f955f9a3/view?project=689f4acb0019f2d2bc66",
+    "description": "Specialty coffee, flaky pastries and all-day brunch plates in a cozy nook.",
+    "menuItems": []
+  }
+]
