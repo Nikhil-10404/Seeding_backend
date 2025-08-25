@@ -6,13 +6,15 @@
   "scripts": {
     "start": "ts-node seed.ts",
     "seed": "ts-node seed.ts",
-    "migrate": "ts-node migrate-restaurant-images.ts"
+    "migrate": "ts-node migrate-restaurant-images.ts",
+    "seed1": "ts-node seed1.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "node-fetch": "^2.7.0"
   },
